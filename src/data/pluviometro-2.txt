@@ -1,6 +1,7 @@
 # Formato explicado en: https://lluvias.jaimeelingeniero.es/formato-fichero
 
 # NOVIEMBRE 2026
+30/11/2026;0
 25/11/2026-29/11/2026;0
 24/11/2026;17
 22/11/2026-23/11/2026;0
