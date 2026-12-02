@@ -1,6 +1,7 @@
 # Formato explicado en: https://lluvias.jaimeelingeniero.es/formato-fichero
 
 # DICIEMBRE 2026
+02/12/2026;0
 01/12/2026;0
 
 # NOVIEMBRE 2026
