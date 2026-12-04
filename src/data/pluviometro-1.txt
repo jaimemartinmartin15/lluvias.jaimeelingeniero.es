@@ -1,12 +1,12 @@
 # Formato explicado en: https://lluvias.jaimeelingeniero.es/formato-fichero
 
 # DICIEMBRE 2026
-03/12/2026;0
+03/12/2026;1.5;lightblue;Acumulado por nieblas y heladas de los últimos días. 
 01/12/2026-02/12/2026;0
 
 # NOVIEMBRE 2026
 25/11/2026-30/11/2026;0
-24/11/2026;15             # acumulado pendiente 0.6L
+24/11/2026;15
 22/11/2026-23/11/2026;0
 21/11/2026;20
 19/11/2026-20/11/2026;0
