@@ -1,6 +1,7 @@
 # Formato explicado en: https://lluvias.jaimeelingeniero.es/formato-fichero
 
 # DICIEMBRE 2026
+14/12/2026;0
 13/12/2026;1;lightblue;Acumulado por nieblas y heladas de los últimos días.
 04/12/2026-12/12/2026;0
 03/12/2026;1.5;lightblue;Acumulado por nieblas y heladas de los últimos días. 
