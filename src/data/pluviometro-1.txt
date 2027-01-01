@@ -1,8 +1,10 @@
 # Formato explicado en: https://lluvias.jaimeelingeniero.es/formato-fichero
 
+# ENERO 2027
+01/01/2027;0
+
 # DICIEMBRE 2026
-31/12/2026;0
-22/12/2026-30/12/2026;0
+22/12/2026-31/12/2026;0
 21/12/2026;2;lightblue;Lluvia meona.
 20/12/2026;0
 19/12/2026;5
